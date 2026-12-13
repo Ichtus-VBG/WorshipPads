@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work or sounds wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. The more precise, the faster it can be fixed.
+  - type: input
+    id: version
+    attributes:
+      label: Worship Pads version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (x64)
+        - Windows (ARM64)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Audio interface and MIDI controller
+      placeholder: "e.g. built-in speakers, Focusrite Scarlett 2i2, Korg nanoKONTROL2"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Load a setlist with …
+        2. Press …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Add screenshots if they help. The "Last MIDI message" box in the MIDI tab shows what the app receives.
+    validations:
+      required: true

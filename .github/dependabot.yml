@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      # egui, eframe and their helper crates are released together and must stay on the same version.
+      egui:
+        patterns: ["egui*", "eframe", "epaint*", "emath", "ecolor"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

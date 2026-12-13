@@ -1,0 +1,5 @@
+# Normalize line endings in the repository; shell scripts must keep LF to run on macOS.
+* text=auto
+*.sh text eol=lf
+*.command text eol=lf
+*.png binary

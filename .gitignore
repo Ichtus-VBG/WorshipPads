@@ -1,0 +1,8 @@
+/target
+/dist
+/WorshipPads-macos-universal.zip
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
