@@ -21,7 +21,7 @@ eframe = { version = "=0.37.0", default-features = false, features = [
     "persistence",
     "wgpu",
 ] }
-midir = "=0.11.1"
+midir = "=0.11.2"
 serde = { version = "=1.0.229", features = ["derive"] }
 sys-locale = "=0.3.2"
 
