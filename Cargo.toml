@@ -22,7 +22,7 @@ eframe = { version = "=0.37.0", default-features = false, features = [
     "wgpu",
 ] }
 midir = "=0.11.1"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 sys-locale = "=0.3.2"
 
 [dev-dependencies]
