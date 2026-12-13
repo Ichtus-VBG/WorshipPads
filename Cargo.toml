@@ -15,7 +15,7 @@ publish = false
 [dependencies]
 cpal = "=0.18.2"
 # wgpu renders through DX12 on Windows (also on ARM), Metal on macOS, and falls back to Vulkan or OpenGL.
-eframe = { version = "=0.37.0", default-features = false, features = [
+eframe = { version = "=0.38.0", default-features = false, features = [
     "accesskit",
     "default_fonts",
     "persistence",
@@ -27,7 +27,7 @@ sys-locale = "=0.3.2"
 
 [dev-dependencies]
 # Draws the window without a screen, for the layout tests and the README screenshots.
-egui_kittest = { version = "=0.37.0", features = ["wgpu", "snapshot"] }
+egui_kittest = { version = "=0.38.0", features = ["wgpu", "snapshot"] }
 
 [profile.release]
 lto = "fat"
